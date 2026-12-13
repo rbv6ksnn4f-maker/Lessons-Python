@@ -23,4 +23,14 @@ matrix = [
 
 '''
 
-#
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+clockwise = [list(column) for column in zip(*matrix[::-1])]
+counterclockwise = [list(column) for column in zip(*matrix)][::-1]
+
+print("По часовой:", clockwise)
+print("Против часовой:", counterclockwise)

@@ -20,3 +20,14 @@ some_list = [111, 222, 333, 444, 555, 666, 777, 888, 999].
 не использовать for и lambda
 
 '''
+
+some_list = [111, 222, 333, 444, 555, 666, 777, 888, 999]
+
+print('---'.join(map(str, some_list)))
+
+
+def split_digits(number):
+    return '-'.join(str(number))
+
+
+print('---'.join(map(split_digits, some_list)))
